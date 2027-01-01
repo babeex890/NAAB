@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bundesamt für Fähigkeitsaufsicht (BFA) · 연방능력안전청</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="https://i.imgur.com/259H9nU.png">
+<style>
+:root{--bg:#f4f4f2;--sf:#ffffff;--sf2:#ffffff;--ink:#141414;--mu:#5b5b58;--ln:#dcdcd7;--ac:#c41e1e;--ac2:#f2c230;--on:#fff;--hd:'Noto Sans KR','Noto Sans KR',sans-serif;--bd:'Noto Sans KR','Noto Sans KR',sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;--r:0px;--hero:rgba(10,10,10,.86)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--bd);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}::selection{background:var(--ac);color:var(--on)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}.mono{font-family:var(--mono)}
+h1,h2,h3,h4{font-family:var(--hd);line-height:1.25;letter-spacing:-.01em}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ac);margin-bottom:12px;display:flex;gap:10px;align-items:center}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--ac)}
+.muted{color:var(--mu)}.note{font-size:12px;color:var(--mu);margin-top:14px}
+/* nav */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .25s,border-color .25s;border-bottom:1px solid transparent}
+header.solid{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-color:var(--ln)}
+.nv{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--hd);font-weight:800;font-size:16px;letter-spacing:.02em;white-space:nowrap}
+.brand img{height:30px;width:auto;max-width:120px;object-fit:contain}
+header:not(.solid) .brand,header:not(.solid) .nl a{color:#fff}
+.nl{display:flex;gap:26px;font-size:13.5px;font-weight:500}.nl a{opacity:.8;transition:opacity .2s}.nl a:hover{opacity:1;color:var(--ac)}
+.mb{display:none;background:none;border:1px solid currentColor;color:inherit;padding:6px 10px;font-size:12px;border-radius:var(--r);cursor:pointer}
+header:not(.solid) .mb{color:#fff}
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;background:#111 center/cover no-repeat;background-image:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.15) 35%,var(--hero) 100%),url('https://i.ibb.co/Q762npS7/TV.png')}
+.hero .wrap{width:100%;padding-top:140px;padding-bottom:64px}
+.hero .logo{height:64px;width:auto;max-width:260px;object-fit:contain;margin-bottom:26px;filter:drop-shadow(0 4px 18px rgba(0,0,0,.5))}
+.hero .eyebrow{color:#fff;opacity:.85}.hero .eyebrow::before{background:#fff}
+.hero h1{font-size:clamp(34px,5.2vw,66px);font-weight:800;max-width:880px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--ac2)}
+.hero p{max-width:600px;margin-top:18px;font-size:16.5px;color:rgba(255,255,255,.82)}
+.native{font-family:var(--hd);margin-top:10px;font-size:15px;opacity:.75;letter-spacing:.02em}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:var(--r);font-size:14px;font-weight:700;background:var(--ac);color:var(--on);border:1px solid var(--ac);cursor:pointer;transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.gh{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+/* stats */
+.stats{background:var(--sf);border-bottom:1px solid var(--ln)}.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats .wrap>div{padding:26px 22px;border-left:1px solid var(--ln)}.stats .wrap>div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font-family:var(--mono);font-size:26px;color:var(--ac);font-weight:600;line-height:1.2}.stats b.sm{font-family:var(--bd);font-size:15.5px;color:var(--ink);font-weight:700;margin-top:4px}
+.stats b.sm2{font-size:19px;font-family:var(--hd)}.stats small{font-size:12px;color:var(--mu)}
+/* ticker */
+.ticker{display:flex;overflow:hidden;background:#000;color:#ddd;font-family:var(--mono);font-size:12.5px;border-bottom:1px solid var(--ln)}
+.tk-l{flex:none;padding:12px 18px;color:var(--ac2);border-right:1px solid #333;z-index:2;background:#000}.tk-t{display:flex;white-space:nowrap;animation:tk 46s linear infinite}
+.tk-t span{padding:12px 28px;border-right:1px solid #222}.tk-t i{font-style:normal;color:var(--ac2)}@keyframes tk{to{transform:translateX(-50%)}}
+/* sections */
+.sec{padding:96px 0}.sec.alt{background:var(--sf)}.sec.dark{background:#0d0d10;color:#eee}.sec.dark .muted{color:#aaa}
+.sec h2{font-size:clamp(26px,3vw,38px);margin-bottom:14px;font-weight:800}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:start}
+.lede p{color:var(--mu);font-size:15.5px;margin-bottom:12px}.lede p:first-of-type{color:var(--ink);font-size:17px}
+.motto{font-family:var(--hd);font-size:clamp(20px,2.2vw,27px);font-weight:700;line-height:1.5;border-left:3px solid var(--ac);padding:6px 0 6px 22px;margin:28px 0}
+.motto cite{display:block;font-family:var(--mono);font-size:11px;font-style:normal;color:var(--mu);margin-top:12px;letter-spacing:.08em}
+dl.facts{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r)}.sec.alt dl.facts{background:var(--bg)}
+dl.facts div{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:13px 18px;border-top:1px solid var(--ln);font-size:14px}dl.facts div:first-child{border-top:0}
+dt{color:var(--mu);font-size:12.5px;padding-top:1px}dd{font-weight:500}
+/* people */
+.people{display:grid;grid-template-columns:1fr 1fr;gap:16px}.people.grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.pc{display:flex;gap:16px;background:var(--bg);border:1px solid var(--ln);border-radius:var(--r);padding:20px}
+.av{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--ac);color:var(--on);font-family:var(--hd);font-weight:800;font-size:20px}
+.pc.big .av{width:68px;height:68px;font-size:26px}.av.ph{width:84px;height:104px;border-radius:var(--r);object-fit:cover;object-position:50% 12%;background:#fff;border:1px solid var(--ln)}.pc.big .av.ph{width:120px;height:150px}
+.pr{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ac)}.pn{font-family:var(--hd);font-size:19px;font-weight:800;margin:2px 0}
+.pp{font-size:13px;color:var(--mu)}.pa{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;font-size:12px}
+.pa span,.pa b,.pa em{padding:3px 9px;border-radius:99px;border:1px solid var(--ln);font-style:normal;font-weight:500}.pa b{background:var(--ac);color:var(--on);border-color:var(--ac)}
+/* tabs */
+.tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--ln);margin:30px 0 28px;scrollbar-width:none}
+.tabs button{flex:none;background:none;border:0;border-bottom:2px solid transparent;color:var(--mu);font:600 14px var(--bd);padding:11px 14px;cursor:pointer;white-space:nowrap}
+.tabs button.on{color:var(--ink);border-color:var(--ac)}.pane{display:none;animation:fd .35s}.pane.on{display:block}@keyframes fd{from{opacity:0;transform:translateY(6px)}}
+.ph{font-size:15px;margin:26px 0 12px;color:var(--ac)}.ph:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}.chips span{padding:7px 13px;border:1px solid var(--ln);background:var(--sf);border-radius:var(--r);font-size:13.5px}
+.sec.alt .chips span{background:var(--bg)}.chips.sm{margin:10px 0 0}.chips.sm span{padding:3px 9px;font-size:12px}
+.bl{list-style:none;display:grid;gap:8px;margin:4px 0 18px}.bl li{position:relative;padding-left:18px;font-size:14.5px;color:var(--ink)}.bl li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:2px;background:var(--ac)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:4px 0 20px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:18px 20px;border-top:2px solid var(--ac)}.sec.alt .card{background:var(--bg)}
+.card h4{font-size:15.5px;margin-bottom:6px}.card p{font-size:13.5px;color:var(--mu)}
+.bq{font-family:var(--hd);font-size:20px;font-weight:700;border-left:3px solid var(--ac);padding-left:18px;margin-bottom:18px}
+/* panels */
+.panel{background:var(--bg);border:1px solid var(--ln);border-radius:var(--r);padding:26px}.sec.dark .panel{background:#16161b;border-color:#2a2a31}
+.gauge svg{width:100%;color:var(--ink)}.gro{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ln);padding-top:14px;margin-top:8px}.gro small{display:block;font-size:11px;color:var(--mu)}.gro b{font-family:var(--mono);font-size:18px}
+.lk{display:flex;gap:8px}.lk input{flex:1;background:transparent;border:1px solid #444;color:inherit;padding:12px 14px;font:14px var(--mono);border-radius:var(--r)}.lk button{background:var(--ac);color:#fff;border:0;padding:0 20px;font-weight:700;border-radius:var(--r);cursor:pointer}
+.lkr{margin-top:16px;font-size:13px;line-height:2;min-height:150px;color:#bbb}.lkr b{color:var(--ac2)}
+.sc{font-size:14px;line-height:1.9;min-height:60px}.sc b{color:var(--ac);font-size:22px}.bar{height:6px;background:var(--ln);border-radius:9px;margin:16px 0 20px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac)}
+.lv{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px}.lv button{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:14px 8px;cursor:pointer;color:var(--ink);font-family:var(--bd)}
+.lv button small{display:block;font-size:11px;color:var(--mu)}.lv button.on{background:var(--ac);color:var(--on);border-color:var(--ac)}.lv button.on small{color:inherit;opacity:.85}.lvt{margin-top:16px;font-size:14px;color:var(--mu);min-height:46px}
+/* relations */
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px}.rel div{padding:16px 18px;border:1px solid var(--ln);border-radius:var(--r);background:var(--bg)}
+.rel b{display:block;font-size:13.5px;color:var(--ac);margin-bottom:4px}.rel span{font-size:13.5px;color:var(--mu)}
+/* locations */
+.locs{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:stretch}.photo{border-radius:var(--r);min-height:320px;background:#222 center/cover;border:1px solid var(--ln)}
+.loclist{display:grid;gap:12px;align-content:start}.loc{padding:18px 20px;border:1px solid var(--ln);border-radius:var(--r);background:var(--sf)}.loc small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ac)}.loc b{font-size:15.5px}
+footer{background:#0a0a0c;color:#999;padding:56px 0 30px;font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer .fb{display:flex;align-items:center;gap:12px;color:#eee;font-family:var(--hd);font-weight:800;font-size:16px}footer .fb img{height:28px;max-width:110px;object-fit:contain}
+footer .cp{width:100%;border-top:1px solid #222;margin-top:26px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:11.5px;color:#666;font-family:var(--mono)}
+@media(max-width:900px){.nl{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--ln);color:var(--ink)!important}.nl.open{display:flex}.nl a{padding:14px 28px;color:var(--ink)!important;border-top:1px solid var(--ln)}.mb{display:block}
+.split,.locs{grid-template-columns:1fr;gap:36px}.stats .wrap{grid-template-columns:1fr 1fr}.stats .wrap>div:nth-child(3){border-left:0;padding-left:0}.people{grid-template-columns:1fr}.sec{padding:72px 0}.hero{min-height:78vh}}
+@media(max-width:520px){.wrap{padding:0 20px}dl.facts div{grid-template-columns:1fr;gap:2px}.rel{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap nv">
+<a href="#top" class="brand"><img src="https://i.imgur.com/259H9nU.png" alt="" onerror="this.remove()">BFA</a>
+<nav class="nl" id="nl"><a href="#about">소개</a><a href="#people">리더십</a><a href="#org">조직·사업</a><a href="#rel">대외 관계</a><a href="#loc">거점</a></nav>
+<button class="mb" id="mb" aria-label="메뉴">MENU</button>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+<img class="logo" src="https://i.imgur.com/259H9nU.png" alt="연방능력안전청 로고" onerror="this.remove()">
+<div class="eyebrow">Bundesamt für Fähigkeitsaufsicht · Berlin</div>
+<h1>역사에서 책임을,<br>기술에서 <em>정밀함</em>을.</h1><div class="native">Verantwortung aus der Geschichte, Präzision in der Technik.</div>
+<p>과거의 전쟁범죄와 국가에 의한 능력 악용을 반면교사로 삼아, 세계에서 가장 엄격한 능력 안전·인권·무기화 방지 체계를 운영하는 독일 연방기관입니다.</p>
+<div class="cta"><a class="btn" href="#org">조직도 보기 →</a><a class="btn gh" href="#loc">본부 위치</a></div>
+</div></section>
+
+<div class="stats"><div class="wrap"><div><b class="">닉 베버</b><small>평의회의장</small></div><div><b class="">독일 베를린</b><small>Hauptsitz</small></div><div><b class="">9개</b><small>주요 조직·부서</small></div></div></div>
+
+<section class="sec" id="about"><div class="wrap split">
+<div><div class="eyebrow">OVERVIEW</div><h2>기관 개요</h2><div class="lede"><p>캐피터 권리 보호 중심. 능력무기화금지법(동의 없는 능력 추출·증폭은 중범죄) 집행, 초상공학 안전 기준 주도. 규정 철저</p><p>과거의 전쟁범죄와 국가에 의한 능력 악용을 반면교사로 삼음</p><p>엄격한 능력 안전·인권·무기화 방지 체계</p><p>초상공학과 첨단기술은 세계 최고 수준</p></div></div>
+<dl class="facts"><div><dt>영문</dt><dd>Bundesamt für Fähigkeitsaufsicht</dd></div><div><dt>약칭</dt><dd>BFA</dd></div><div><dt>기관 성격</dt><dd>독일 연방정부 산하 연방기관</dd></div><div><dt>본부</dt><dd>베를린</dd></div><div><dt>최고 의결기관</dt><dd>연방능력안전평의회</dd></div><div><dt>최고 책임자</dt><dd>연방능력안전청장</dd></div><div><dt>최고 현장권한</dt><dd>연방특수대응총감</dd></div></dl>
+</div></section>
+
+<section class="sec alt" id="people"><div class="wrap"><div class="eyebrow">LEADERSHIP</div><h2>기관 수뇌부</h2><p class="muted" style="margin-bottom:28px"></p><div class="people"><div class="pc big">
+  <img class="av ph" src="https://i.ibb.co/n8jh8JVd/4124414141.png" alt="닉 베버" loading="lazy">
+  <div class="pi"><div class="pr">평의회의장</div><div class="pn">닉 베버</div>
+  <div class="pp">BFA 연방능력안전위원회 평의회의장</div>
+  <div class="pa"><span>해제</span><b>국부급 · 892pt</b><em>남성 · 46세</em></div></div>
+</div></div></div></section>
+
+<section class="sec" id="org"><div class="wrap">
+<div class="eyebrow">ORGANIZATION</div><h2>조직 구조</h2>
+<div class="tabs" id="tabs"><button data-t="0" class=on>연방능력안전평의회</button><button data-t="1">주요 조직</button><button data-t="2">독일의 핵심 법률 — 능력무기화금지법</button></div><div class="pane on" data-p="0"><div class="chips"><span>평의회의장</span><span>연방평의관</span><span>안전평의관</span><span>기술평의관</span><span>인권평의관</span><span>산업안전평의관</span></div></div><div class="pane" data-p="1"><div class="cards"><div class="card"><h4>연방능력감정국</h4><div class="chips sm"><span>감정총감</span><span>수석연방감정관</span><span>연방감정관</span><span>현장감정관</span><span>재감정관</span></div></div><div class="card"><h4>능력안전기술국</h4><div class="chips sm"><span>기술총감</span><span>안전기준관</span><span>시설안전관</span><span>능력사용규정관</span><span>억제장비안전관</span></div></div><div class="card"><h4>능력사고조사국</h4><div class="chips sm"><span>사고조사총감</span><span>사고조사관</span><span>현장조사관</span><span>원인분석관</span><span>재발방지관</span></div></div><div class="card"><h4>능력인권보호국</h4><div class="chips sm"><span>인권총감</span><span>캐피터권리관</span><span>시민권리관</span><span>능력차별조사관</span><span>피해구제관</span></div></div><div class="card"><h4>능력무기화방지국</h4><div class="chips sm"><span>무기화방지총감</span><span>군사능력감시관</span><span>생체실험감시관</span><span>능력무기연구감독관</span><span>불법연구조사관</span></div></div><div class="card"><h4>초상공학기술국</h4><div class="chips sm"><span>공학총감</span><span>능력측정기술관</span><span>능력억제기술관</span><span>캐피터의료기술관</span><span>특수장비개발관</span></div></div><div class="card"><h4>연방위험평가국</h4><div class="chips sm"><span>위험평가총감</span><span>위험분석관</span><span>사고예측관</span><span>산업위험관</span><span>전략위험관</span></div></div><div class="card"><h4>연방특수대응국</h4><div class="chips sm"><span>특수대응총감</span><span>광역대응관</span><span>현장대응관</span><span>구조관</span><span>긴급의료관</span></div></div><div class="card"><h4>연방능력감찰국</h4><div class="chips sm"><span>최고감찰관</span><span>연방감찰관</span><span>특별감찰관</span></div></div></div></div><div class="pane" data-p="2"><ul class="bl"><li>국가·기업·연구기관의 캐피터 무기화 및 강제 생체실험 제한</li><li>캐피터의 동의 없는 능력 추출·복제·강제 증폭을 최고 수준의 범죄로 분류</li></ul></div>
+</div></section>
+
+<section class="sec alt" id="rel"><div class="wrap"><div class="eyebrow">RELATIONS</div><h2>대외 관계</h2><p class="muted" style="margin-bottom:28px">주요 기관·기업과의 협력과 긴장 관계</p><div class="rel"><div><b>ICAA↔BFA</b><span>국제 능력안전규정·캐피터 인권 협력</span></div></div></div></section>
+
+<section class="sec" id="loc"><div class="wrap">
+<div class="eyebrow">HEADQUARTERS</div><h2>본부</h2>
+<div class="locs" style="margin-top:28px"><div class="photo" style="background-image:url('https://i.ibb.co/Q762npS7/TV.png')"></div><div class="loclist"><div class="loc"><small>HAUPTSITZ</small><b>독일 베를린</b></div><div class="loc"><small>GESETZ</small><b>능력무기화금지법 집행기관</b></div></div></div>
+</div></section>
+
+<footer><div class="wrap">
+<div><div class="fb"><img src="https://i.imgur.com/259H9nU.png" alt="" onerror="this.remove()">BFA</div><p style="margin-top:12px;max-width:380px">과거의 전쟁범죄와 국가에 의한 능력 악용을 반면교사로 삼아, 세계에서 가장 엄격한 능력 안전·인권·무기화 방지 체계를 운영하는 독일 연방기관입니다.</p></div>
+<div style="text-align:right"><div>독일 베를린</div><div>능력무기화금지법 집행기관</div></div>
+<div class="cp"><span>© Bundesamt für Fähigkeitsaufsicht</span><span>본 웹사이트의 인물·기관·수치는 가상의 세계관 「캐피터」를 바탕으로 한 창작 콘텐츠입니다.</span></div>
+</div></footer>
+<script>
+(function(){const h=document.getElementById('hd');const f=()=>h.classList.toggle('solid',scrollY>40);f();addEventListener('scroll',f,{passive:true});
+const nl=document.getElementById('nl');document.getElementById('mb').onclick=()=>nl.classList.toggle('open');nl.querySelectorAll('a').forEach(a=>a.onclick=()=>nl.classList.remove('open'));
+const B=[...document.querySelectorAll('#tabs button')],P=[...document.querySelectorAll('.pane')];B.forEach((b,i)=>b.onclick=()=>{B.forEach((x,j)=>x.classList.toggle('on',i===j));P.forEach((x,j)=>x.classList.toggle('on',i===j))});})();
+</script>
+</body>
+</html>
